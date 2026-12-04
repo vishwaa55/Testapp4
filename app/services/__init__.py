@@ -1,0 +1,1 @@
+"""ShopEase service layer."""
